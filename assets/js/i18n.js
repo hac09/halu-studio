@@ -463,7 +463,7 @@ const translations = {
         
         // Privacy Policy (shared)
         'privacy-h1': 'プライバシーポリシー',
-        'privacy-updated': '最終更新日：2026年11月1日',
+        'privacy-updated': '最終更新日：2026年12月2日',
         'privacy-s1-heading': '1. はじめに',
         'privacy-s1-intro': 'halu Studio（以下「当方」）は、当方が開発・提供するすべてのアプリケーション（以下「本アプリ」）において、ユーザーのプライバシーを尊重し、個人情報の適切な保護に努めています。本ポリシーは、当方のすべてのアプリに共通して適用されます。',
         'privacy-s1-app-label': '対象アプリ：',
