@@ -468,7 +468,7 @@ const translations = {
         
         // Privacy Policy (shared)
         'privacy-h1': 'プライバシーポリシー',
-        'privacy-updated': '最終更新日：2026年12月2日',
+        'privacy-updated': '最終更新日：2026年12月3日',
         'privacy-s1-heading': '1. はじめに',
         'privacy-s1-intro': 'halu Studio（以下「当方」）は、当方が開発・提供するすべてのアプリケーション（以下「本アプリ」）において、ユーザーのプライバシーを尊重し、個人情報の適切な保護に努めています。本ポリシーは、当方のすべてのアプリに共通して適用されます。',
         'privacy-s1-app-label': '対象アプリ：',
@@ -546,7 +546,7 @@ const translations = {
 
         // Terms of Service (shared)
         'terms-h1': '利用規約',
-        'terms-updated': '最終更新日：2026年10月21日',
+        'terms-updated': '最終更新日：2026年12月3日',
         'terms-s1-heading': '1. はじめに',
         'terms-s1-intro': '本利用規約（以下「本規約」）は、halu Studio（以下「当方」）が提供するすべてのアプリケーション（以下「本アプリ」）の利用条件を定めるものです。本アプリをダウンロード・インストールした時点で、本規約に同意したものとみなします。',
         'terms-s1-app-label': '対象アプリ：',
