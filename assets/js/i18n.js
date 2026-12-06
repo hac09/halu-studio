@@ -546,7 +546,7 @@ const translations = {
 
         // Terms of Service (shared)
         'terms-h1': '利用規約',
-        'terms-updated': '最終更新日：2026年12月3日',
+        'terms-updated': '最終更新日：2026年12月6日',
         'terms-s1-heading': '1. はじめに',
         'terms-s1-intro': '本利用規約（以下「本規約」）は、halu Studio（以下「当方」）が提供するすべてのアプリケーション（以下「本アプリ」）の利用条件を定めるものです。本アプリをダウンロード・インストールした時点で、本規約に同意したものとみなします。',
         'terms-s1-app-label': '対象アプリ：',
