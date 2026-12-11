@@ -27,7 +27,7 @@ layout: default
       <li>愛車の登録：車とバイクの区分・車体の形・色を選び、メーカーと車種名は一覧から選べます（一覧にない車種は自分で入力できます）</li>
       <li>全国チェックポイント：駅・道の駅・SA/PA・ダム・城・大橋・長いトンネル・絶景道路・海水浴場・湖などを収録し、都道府県ごとの達成率も見られます</li>
       <li>市区町村：実際に走った道から通った市区町村を数えます。都道府県ごとの達成率と市区町村ごとのバッジがあり、ひとつの都道府県を走り切ると「全市区町村制覇」のバッジが付きます（車で行けない島の村などは対象外）</li>
-      <li>バッジ：走行距離・日数・クロス・チェックポイントのジャンル・都道府県デビュー・地方制覇・季節の記念日など、300種以上の刺しゅうワッペン風バッジを集められます。選んだバッジ5個までをランキングやクロスした相手に見せられます（バッジの一覧で長押しして「プロフィールに表示」）</li>
+      <li>バッジ：走行距離・日数・クロス・チェックポイントのジャンル・都道府県デビュー・地方制覇・季節の記念日など、300種以上の刺しゅうワッペン風バッジを集められます。選んだバッジ5個まで（Proは7個まで）をランキングやクロスした相手に見せられます（バッジの一覧で長押しして「プロフィールに表示」）</li>
       <li>ランキング：距離・クロス・日数・バッジの数・チェックポイントの数を今日・今週・トータルで競えます。順位は最後までたどれます（参加はいつでもやめられます）</li>
       <li>通報・ブロック：困った相手は「通報・ブロック」で見えなくできます（クロス図鑑の「…」・走行中の地図で相手の車を長押し・ランキングの行を長押し・友達の一覧・テリトリーの持ち主の札）</li>
       <li>記録カード：累計の記録を1枚にまとめて、SNSでシェアできます</li>
@@ -122,6 +122,11 @@ layout: default
           <td style="border: 1px solid #ddd; padding: 8px; text-align: center;">✅</td>
         </tr>
         <tr>
+          <td style="border: 1px solid #ddd; padding: 8px;">自動スタート（車のCarPlayやBluetoothにつなぐと始まり、外すと終わる）</td>
+          <td style="border: 1px solid #ddd; padding: 8px; text-align: center;">❌</td>
+          <td style="border: 1px solid #ddd; padding: 8px; text-align: center;">✅</td>
+        </tr>
+        <tr>
           <td style="border: 1px solid #ddd; padding: 8px;">広告表示</td>
           <td style="border: 1px solid #ddd; padding: 8px; text-align: center;">あり</td>
           <td style="border: 1px solid #ddd; padding: 8px; text-align: center;">なし</td>
@@ -138,6 +143,16 @@ layout: default
         </tr>
         <tr>
           <td style="border: 1px solid #ddd; padding: 8px;">GPX/CSV書き出し、iCloudバックアップ</td>
+          <td style="border: 1px solid #ddd; padding: 8px; text-align: center;">❌</td>
+          <td style="border: 1px solid #ddd; padding: 8px; text-align: center;">✅</td>
+        </tr>
+        <tr>
+          <td style="border: 1px solid #ddd; padding: 8px;">プロフィールに表示するバッジ</td>
+          <td style="border: 1px solid #ddd; padding: 8px; text-align: center;">5個まで</td>
+          <td style="border: 1px solid #ddd; padding: 8px; text-align: center;">7個まで</td>
+        </tr>
+        <tr>
+          <td style="border: 1px solid #ddd; padding: 8px;">Proだけの称号の言葉・アバターの金色の枠</td>
           <td style="border: 1px solid #ddd; padding: 8px; text-align: center;">❌</td>
           <td style="border: 1px solid #ddd; padding: 8px; text-align: center;">✅</td>
         </tr>
@@ -201,6 +216,11 @@ layout: default
     <div class="faq-item">
       <div class="faq-question">Q: ニックネームや愛車の写真が登録できません</div>
       <div class="faq-answer">連絡先・住所・出会い・性的・暴力・薬物・差別などの言葉を含む名前は受け付けません。愛車の写真は公開前に端末の中で文字認識を行い、文字や数字（ナンバープレート・看板など）が読める写真は公開できません。写真を外部に送って検査することはありません。</div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-question">Q: 自動スタートの設定のしかたは？（Pro）</div>
+      <div class="faq-answer">アプリの設定で「自動スタート」をオンにしてから、iPhoneの「ショートカット」アプリで次のように設定します。1. 画面の下の「オートメーション」を選び、右上の「＋」を押す。2. 「CarPlay」を選んで「接続時」にチェックを入れる（CarPlayがない車は「Bluetooth」を選んで車のオーディオを選ぶ）。3. 「すぐに実行」を選んで「次へ」。4. 「ドライブCROSS」の「ドライブを始める」を選んで「完了」。5. もう一度「＋」から同じように作り、こんどは「接続解除時」に「ドライブを終える」を選ぶ。外れてから3分以内につなぎ直せば同じドライブを続けます。終わるときはふつうの終了と同じように記録を保存します。自動で始まると位置の共有も始まります。シークレットモードとプライバシー範囲はそのまま効きます。アプリ内の 設定 →「自動スタートの設定」にも同じ手順があります。</div>
     </div>
 
     <div class="faq-item">
