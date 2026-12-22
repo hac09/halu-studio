@@ -145,7 +145,7 @@
         <header>
             <p class="brand">halu Studio</p>
             <h1 data-i18n="privacy-h1">プライバシーポリシー</h1>
-            <p class="updated" data-i18n="privacy-updated">最終更新日：2026年12月6日</p>
+            <p class="updated" data-i18n="privacy-updated">最終更新日：2026年12月23日</p>
         </header>
 
         <section>
@@ -253,6 +253,21 @@
                 <li><strong>広告</strong>：無料でお使いの場合、Google AdMob による広告を表示します。広告の表示と効果の測定のため、AdMob が端末の情報（広告用の識別子を含む）を Google に送ることがあります。広告用の識別子（IDFA）は「アプリのトラッキングの透明性（ATT）」の画面で許可した場合だけ使われます。許可しない場合は興味に合わせない広告を表示します。欧州経済領域・英国などでは Google の同意画面（UMP）で同意を確認してから広告を表示し、設定の「広告の同意設定」からいつでも見直せます。ドライブCROSS Pro では広告を表示しません。</li>
                 <li><strong>道路情報・友達・テリトリー</strong>：利用者が報告した道路情報、友達申請、テリトリーのポイントはサーバーに保存し、他の利用者に表示します（道路情報は最長12時間で表示を終えます）。</li>
             </ul>
+
+            <h3 id="zeroline-data">2.8 ZERO LINE で取り扱う情報</h3>
+            <p>ZERO LINE（以下、このセクションでは「本アプリ」）では次のとおり情報を取り扱います。氏名・メールアドレス・電話番号の登録は不要で、位置情報・連絡先・写真・マイクは使いません。広告は表示せず、広告用の識別子（IDFA）も使いません。</p>
+            <ul>
+                <li><strong>匿名ID</strong>：初めて起動したときに、Firebase Authentication の匿名ログインで自動的に作られる識別子です。氏名などとは結び付きません。通報への対応と利用停止の管理に使います。アプリを削除して入れ直すと、別の匿名IDになります。</li>
+                <li><strong>ニックネームと合言葉</strong>：ニックネーム（8文字まで）は端末の中に保存し、オンライン対戦のとき同じルームの人に表示します。合言葉はルームに入るために使い、Photon のサーバーでルームの名前として処理されます。本名や連絡先などは入れないでください。</li>
+                <li><strong>対戦中の通信</strong>：操作・車の位置・ニックネームを、Photon を通じて同じルームの端末とやり取りします。当方のサーバーには保存しません。接続のため IP アドレスが Photon のサーバーで処理されます。</li>
+                <li><strong>通報</strong>：他の利用者を通報した場合は、通報した人と相手の匿名ID、相手のニックネーム、ルームを見分けるための符号（合言葉そのものではありません）、通報の理由と補足（100文字まで）、日時、アプリの版を、運営が確認するために Cloud Firestore（保存場所は東京）へ保存します。通報した人が誰かを相手に伝えることはありません。保存した通報は、対応に必要な期間が過ぎたあと削除します。</li>
+                <li><strong>ブロック</strong>：ブロックした相手の匿名IDは端末の中にだけ保存します。サーバーには送りません。</li>
+                <li><strong>利用の停止</strong>：規約に反する利用があった場合、運営は対象の匿名IDに対する措置（警告・一時停止・永久停止の別、理由の区分、期限）を Cloud Firestore に保存します。アプリは自分の匿名IDの分だけを読み取り、端末の中にも保存します。</li>
+                <li><strong>ゲームの記録</strong>：ガレージの持ち物、ジェム・コイン・整備パーツの残高、強化の段階、ガチャの履歴は端末の中にだけ保存します。サーバーには送りません。</li>
+                <li><strong>分析とクラッシュ情報</strong>：アプリの使われ方の分析（Google アナリティクス for Firebase）とクラッシュ情報の収集（Firebase Crashlytics）を行います。</li>
+                <li><strong>削除の依頼</strong>：サーバー上の通報・利用停止の記録などの開示・訂正・削除は、アプリの「せってい」→「お問い合わせ」に表示される「あなたのID」を添えて、support@halu-studio.jp へご連絡ください。端末の中の記録はアプリを削除すると消えます。</li>
+            </ul>
+
         </section>
 
         <section>
@@ -290,6 +305,7 @@
             <ul>
                 <li data-i18n="privacy-s4-4-item1">アプリを削除すると、端末内のデータは完全に削除されます</li>
                 <li data-i18n="privacy-s4-4-item2">クラウドに保存されたデータは、アカウント削除機能（アプリ内設定）から削除できます</li>
+                <li>ZERO LINE にはアカウント削除機能はありません。サーバー上の通報・利用停止の記録の開示・訂正・削除は、「2.8 ZERO LINE で取り扱う情報」に書いた方法でご依頼ください</li>
             </ul>
         </section>
 
@@ -301,6 +317,7 @@
             <ul>
                 <li data-i18n="privacy-s5-firebase-item1">認証・データベース・プッシュ通知・クラウド処理に使用</li>
                 <li>アプリの利用状況の分析（Firebase Analytics）とクラッシュレポートの収集（Firebase Crashlytics）に使用。個人を特定できる情報は送信しません</li>
+                <li>ZERO LINE では、匿名ログイン（Firebase Authentication）と、通報・利用停止の記録の保存（Cloud Firestore。保存場所は東京）に使用</li>
                 <li data-i18n-html="privacy-s5-firebase-item2">プライバシーポリシー：<a href="https://firebase.google.com/support/privacy" target="_blank">https://firebase.google.com/support/privacy</a></li>
             </ul>
 
