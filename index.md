@@ -101,6 +101,12 @@ layout: default
 <script>
 // リリースから30日以内のアプリに「NEW」を付ける（30日たつと自動で外れる）
 (function () {
+  // 新しい順に並べる（同じ日は今の並びのまま）
+  var grid = document.querySelector('.app-grid');
+  Array.prototype.slice.call(grid.querySelectorAll('.app-card[data-release]'))
+    .map(function (c, i) { return { c: c, i: i, d: c.getAttribute('data-release') }; })
+    .sort(function (a, b) { return a.d < b.d ? 1 : a.d > b.d ? -1 : a.i - b.i; })
+    .forEach(function (x) { grid.appendChild(x.c); });
   var now = Date.now(), day = 86400000;
   document.querySelectorAll('.app-card[data-release]').forEach(function (c) {
     var t = Date.parse(c.getAttribute('data-release') + 'T00:00:00+09:00');
