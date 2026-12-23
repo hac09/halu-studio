@@ -63,6 +63,39 @@ layout: default
   <p class="app-desc">シンプルで使いやすい割勘計算アプリ</p>
 </div>
 
+<div class="app-card">
+  <h3 class="app-name-top">GlucoOverlay</h3>
+  <a href="https://apps.apple.com/jp/app/id6824004067" class="app-icon-link" target="_blank">
+    <div class="app-icon">
+      <img src="{{ '/assets/images/glucooverlay-icon.png' | relative_url }}" alt="GlucoOverlay">
+    </div>
+  </a>
+  <h3 class="app-name">GlucoOverlay</h3>
+  <p class="app-desc">FreeStyleリブレやDexcomの血糖値を、食事・運動・インスリンの記録と重ねて振り返るアプリ</p>
+</div>
+
+<div class="app-card">
+  <h3 class="app-name-top">ドライブCROSS</h3>
+  <a href="https://apps.apple.com/jp/app/id6820070395" class="app-icon-link" target="_blank">
+    <div class="app-icon">
+      <img src="{{ '/assets/images/drivecross-icon.png' | relative_url }}" alt="ドライブCROSS">
+    </div>
+  </a>
+  <h3 class="app-name">ドライブCROSS</h3>
+  <p class="app-desc">ドライブのルートを記録して、道ですれ違う人との「クロス」を楽しめるドライブアプリ</p>
+</div>
+
+<div class="app-card">
+  <h3 class="app-name-top">焚き火日和</h3>
+  <a href="https://apps.apple.com/jp/app/id6823945469" class="app-icon-link" target="_blank">
+    <div class="app-icon">
+      <img src="{{ '/assets/images/takibi-icon.png' | relative_url }}" alt="焚き火日和">
+    </div>
+  </a>
+  <h3 class="app-name">焚き火日和</h3>
+  <p class="app-desc">星空の下で小さな焚き火を育てて眺める、のんびり焚き火アプリ</p>
+</div>
+
 </div>
 
 <p class="legal-links" style="text-align: center; margin-top: 48px;">
