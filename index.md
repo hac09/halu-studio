@@ -8,7 +8,7 @@ layout: default
 
 <div class="app-grid">
 
-<div class="app-card">
+<div class="app-card" data-release="2026-07-01">
   <h3 class="app-name-top">ここおる</h3>
   <a href="https://apps.apple.com/jp/app/id6758395458" class="app-icon-link" target="_blank">
     <div class="app-icon">
@@ -19,7 +19,7 @@ layout: default
   <p class="app-desc">離れた家族の安否をボタンひとつで確認できる見守りアプリ</p>
 </div>
 
-<div class="app-card">
+<div class="app-card" data-release="2025-12-25">
   <h3 class="app-name-top">TravelLogger</h3>
   <a href="https://apps.apple.com/jp/app/id6756373455" class="app-icon-link" target="_blank">
     <div class="app-icon">
@@ -30,7 +30,7 @@ layout: default
   <p class="app-desc">GPS位置情報で移動ルートを自動記録する旅行ログアプリ</p>
 </div>
 
-<div class="app-card">
+<div class="app-card" data-release="2026-01-04">
   <h3 class="app-name-top">出退勤記録</h3>
   <a href="https://apps.apple.com/jp/app/id6756882518" class="app-icon-link" target="_blank">
     <div class="app-icon">
@@ -41,7 +41,7 @@ layout: default
   <p class="app-desc">シンプルで使いやすい出退勤管理アプリ</p>
 </div>
 
-<div class="app-card">
+<div class="app-card" data-release="2026-01-04">
   <h3 class="app-name-top">書類スキャナー</h3>
   <a href="https://apps.apple.com/jp/app/id6757141066" class="app-icon-link" target="_blank">
     <div class="app-icon">
@@ -52,7 +52,7 @@ layout: default
   <p class="app-desc">カメラで撮影した書類をPDF化するスキャナーアプリ</p>
 </div>
 
-<div class="app-card">
+<div class="app-card" data-release="2026-01-04">
   <h3 class="app-name-top">割勘マスター</h3>
   <a href="https://apps.apple.com/jp/app/id6756515582" class="app-icon-link" target="_blank">
     <div class="app-icon">
@@ -63,7 +63,7 @@ layout: default
   <p class="app-desc">シンプルで使いやすい割勘計算アプリ</p>
 </div>
 
-<div class="app-card">
+<div class="app-card" data-release="2026-11-30">
   <h3 class="app-name-top">GlucoOverlay</h3>
   <a href="https://apps.apple.com/jp/app/id6824004067" class="app-icon-link" target="_blank">
     <div class="app-icon">
@@ -74,7 +74,7 @@ layout: default
   <p class="app-desc">FreeStyleリブレやDexcomの血糖値を、食事・運動・インスリンの記録と重ねて振り返るアプリ</p>
 </div>
 
-<div class="app-card">
+<div class="app-card" data-release="2026-12-19">
   <h3 class="app-name-top">ドライブCROSS</h3>
   <a href="https://apps.apple.com/jp/app/id6820070395" class="app-icon-link" target="_blank">
     <div class="app-icon">
@@ -85,7 +85,7 @@ layout: default
   <p class="app-desc">ドライブのルートを記録して、道ですれ違う人との「クロス」を楽しめるドライブアプリ</p>
 </div>
 
-<div class="app-card">
+<div class="app-card" data-release="2026-11-04">
   <h3 class="app-name-top">焚き火日和</h3>
   <a href="https://apps.apple.com/jp/app/id6823945469" class="app-icon-link" target="_blank">
     <div class="app-icon">
@@ -97,6 +97,22 @@ layout: default
 </div>
 
 </div>
+
+<script>
+// リリースから30日以内のアプリに「NEW」を付ける（30日たつと自動で外れる）
+(function () {
+  var now = Date.now(), day = 86400000;
+  document.querySelectorAll('.app-card[data-release]').forEach(function (c) {
+    var t = Date.parse(c.getAttribute('data-release') + 'T00:00:00+09:00');
+    if (!isNaN(t) && now - t >= 0 && now - t < 30 * day) {
+      var b = document.createElement('span');
+      b.className = 'new-badge';
+      b.textContent = 'NEW';
+      c.appendChild(b);
+    }
+  });
+})();
+</script>
 
 <p class="legal-links" style="text-align: center; margin-top: 48px;">
   <a href="./privacy.html">プライバシーポリシー</a>　・　<a href="./terms.html">利用規約</a>　・　<a href="./tokushoho.html">特定商取引法に基づく表記</a>
