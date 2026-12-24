@@ -74,7 +74,7 @@ layout: default
   <p class="app-desc">FreeStyleリブレやDexcomの血糖値を、食事・運動・インスリンの記録と重ねて振り返るアプリ</p>
 </div>
 
-<div class="app-card" data-release="2026-12-19" data-updated="2026-12-20">
+<div class="app-card" data-release="2026-12-19" data-updated="2026-12-24">
   <h3 class="app-name-top">ドライブCROSS</h3>
   <a href="https://apps.apple.com/jp/app/id6820070395" class="app-icon-link" target="_blank">
     <div class="app-icon">
