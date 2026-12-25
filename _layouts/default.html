@@ -1,3 +1,32 @@
+{% if page.url == "/" %}
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8">
+    <title>Halu Studio｜暮らしに寄り添う小さなアプリ</title>
+    <meta name="description" content="Halu Studioは、見守り・ドライブ・記録など、暮らしに寄り添う小さなiPhoneアプリをつくっています。">
+    <meta property="og:title" content="Halu Studio｜暮らしに寄り添う小さなアプリ">
+    <meta property="og:description" content="見守り・ドライブ・記録など、暮らしに寄り添う小さなiPhoneアプリをつくっています。">
+    <meta property="og:type" content="website">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#fff9f1">
+    <link rel="stylesheet" href="{{ '/assets/css/style.css?v=' | append: site.github.build_revision | relative_url }}">
+  </head>
+  <body class="home">
+    <header class="hero" role="banner">
+      <img src="{{ '/assets/images/halustudio-logo-crop.png' | relative_url }}" alt="Halu Studio">
+      <h1>暮らしに寄り添う<br class="sp-br">小さなアプリ</h1>
+      <p>Halu Studioがつくるアプリを紹介します。</p>
+    </header>
+
+    <main id="content" class="wrap" role="main">
+      {{ content }}
+
+      <footer class="foot">© {{ "now" | date: "%Y" }} Halu Studio. All rights reserved.</footer>
+    </main>
+  </body>
+</html>
+{% else %}
 <!DOCTYPE html>
 <html lang="{{ site.lang | default: "en-US" }}">
   <head>
@@ -29,3 +58,4 @@
     </main>
   </body>
 </html>
+{% endif %}
