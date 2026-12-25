@@ -3,82 +3,204 @@
 
 @import "{{ site.theme }}";
 
-body {
-  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-  background-color: #f9f9f9;
-}
-
-.page-header {
-  background-image: linear-gradient(120deg, #155799, #159957);
-  padding: 3rem 1rem;
-  text-align: center;
-
-  .site-logo {
-    max-width: 300px;
-    height: auto;
-    margin-bottom: 1rem;
-    background: white;
-    padding: 1rem;
-    border-radius: 8px;
+// ===== サブページ（プライバシー・規約・特商法・各アプリのサポート等） =====
+// トップ（body.home）と同じ配色・フォント・丸みで揃える。本文のHTMLは変えずCSSだけで整える。
+body.sub {
+  box-sizing: border-box;
+  * { box-sizing: border-box; }
+  & {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Noto Sans JP", sans-serif;
+    font-size: 16px;
+    color: #3b3a4a;
+    background: #fff9f1;
+    line-height: 1.8;
+    overflow-wrap: anywhere;
   }
-}
 
-.main-content {
-  max-width: 960px;
-  margin: 0 auto;
-  padding: 40px 20px;
-
-  // セクションタイトル
-  h2 {
-    font-size: 2rem;
+  // ヘッダー（トップのヒーローと同じ背景とロゴ）
+  .page-header,
+  &.legal::before {
+    display: block;
     text-align: center;
-    margin-bottom: 40px;
-    color: #2c3e50;
-    position: relative;
+    padding: 36px 20px 64px;
+    background:
+      radial-gradient(circle at 15% 20%, #ffe3d1 0, transparent 45%),
+      radial-gradient(circle at 85% 10%, #d9f0ff 0, transparent 42%),
+      radial-gradient(circle at 70% 90%, #e4f7d8 0, transparent 40%),
+      #fff9f1;
+  }
+  .page-header {
+    a { display: inline-block; }
+    .site-logo { height: 48px; width: auto; max-width: 100%; background: none; padding: 0; margin: 0; border-radius: 0; }
+    .project-tagline { margin: 12px 0 0 !important; text-align: center; padding: 0; font-size: .95rem; font-weight: 400; color: #6b6a7a; opacity: 1; background: none; border: 0; border-radius: 0; }
+  }
+  // 単独のHTML（privacy / terms / tokushoho）はヘッダー要素が無いので、ロゴを疑似要素で出す
+  &.legal::before {
+    content: "";
+    height: 148px;
+    padding: 0;
+    background:
+      url("../images/halustudio-logo-crop.png") center 36px / auto 48px no-repeat,
+      radial-gradient(circle at 15% 20%, #ffe3d1 0, transparent 45%),
+      radial-gradient(circle at 85% 10%, #d9f0ff 0, transparent 42%),
+      radial-gradient(circle at 70% 90%, #e4f7d8 0, transparent 40%),
+      #fff9f1;
+  }
 
-    &::after {
-      content: "";
-      display: block;
-      width: 50px;
-      height: 3px;
-      background-color: #3498db;
-      margin: 10px auto 0;
+  #skip-to-content { display: none; }
+
+  // 本文カード
+  .main-content,
+  .container {
+    position: relative;
+    display: block;
+    max-width: 860px;
+    margin: -40px auto 40px;
+    padding: 40px 44px 28px;
+    background: #fff;
+    border-radius: 28px;
+    box-shadow: 0 8px 28px rgba(160, 120, 70, .12);
+    font-size: 1rem;
+    color: #3b3a4a;
+  }
+
+  .main-content > h3,
+  .main-content > h3 + p,
+  .main-content > h3 + p + ul { display: block; }
+
+  // 見出し
+  h1 {
+    margin: 0 0 .6em;
+    font-size: 1.9rem;
+    line-height: 1.4;
+    font-weight: 800;
+    letter-spacing: .02em;
+    text-align: center;
+    color: #3b3a4a;
+  }
+  h2 {
+    margin: 2.2em 0 .9em !important;
+    padding: .55em 1em;
+    font-size: 1.25rem;
+    line-height: 1.5;
+    font-weight: 800;
+    text-align: left;
+    color: #3b3a4a;
+    background: #fff0e6;
+    border-left: 6px solid #ffb27a;
+    border-radius: 14px;
+    &::after { content: none; display: none; }
+  }
+  h3 {
+    margin: 1.8em 0 .6em !important;
+    padding-bottom: .25em;
+    font-size: 1.08rem;
+    font-weight: 800;
+    color: #3b3a4a;
+    border-bottom: 2px dashed #ffd9bd;
+  }
+  h4 { margin: 1.4em 0 .4em !important; font-size: 1rem; font-weight: 800; color: #3b3a4a; }
+  header { text-align: center; margin-bottom: 1.6em; }
+  header h1 { margin-bottom: .3em; }
+  .brand { margin: 0 0 .4em; font-size: .85rem; font-weight: 700; letter-spacing: .08em; color: #e8743b; }
+  .updated { margin: 0; font-size: .88rem; color: #8a8a98; }
+
+  // 本文
+  p, li { margin: 0 0 .8em; font-size: 1rem; line-height: 1.8; color: #3b3a4a; }
+  p:last-child, li:last-child { margin-bottom: 0; }
+  ul, ol { margin: .4em 0 1em; padding-left: 1.5em; }
+  li::marker { color: #ffa466; font-weight: 700; }
+  strong { font-weight: 800; }
+  a { color: #c4561f; text-decoration: underline; text-underline-offset: 3px; word-break: break-all; &:hover { color: #e8743b; } }
+  hr { border: 0; border-top: 2px dashed #ffe3cc; margin: 2em 0; }
+  section { margin: 0; }
+  code { padding: .1em .45em; font-size: .9em; background: #fff0e6; border-radius: 6px; color: #3b3a4a; }
+
+  // 注意書き・タグ
+  .note {
+    margin: 1.2em 0;
+    padding: 16px 20px;
+    background: #fffaf4;
+    border: 2px solid #ffe9d6;
+    border-left: 6px solid #ffb27a;
+    border-radius: 18px;
+    > :last-child { margin-bottom: 0; }
+  }
+  .app-list { display: flex; flex-wrap: wrap; gap: 8px; margin: 16px 0; }
+  .app-tag { padding: 4px 14px; font-size: .86rem; font-weight: 700; color: #e8743b; background: #fff0e6; border-radius: 99px; }
+
+  // よくある質問
+  .faq-item {
+    margin: 0 0 14px;
+    padding: 16px 20px;
+    background: #fffaf4;
+    border: 2px solid #ffe9d6;
+    border-radius: 18px;
+  }
+  .faq-question { margin: 0 0 .5em; font-weight: 800; color: #3b3a4a; }
+  .faq-answer { margin: 0; color: #4a4958; }
+
+  // 表（長い表はカードの中だけで横スクロール）
+  table {
+    display: block;
+    width: 100% !important;
+    max-width: 100%;
+    margin: 1em 0 1.4em;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    border-collapse: collapse;
+    border-spacing: 0;
+    font-size: .94rem;
+  }
+  th, td {
+    padding: .6em .8em !important;
+    border: 1px solid #f1e3d3 !important;
+    text-align: left;
+    vertical-align: top;
+    line-height: 1.6;
+  }
+  th { background: #fff0e6; font-weight: 800; color: #3b3a4a; }
+  tr:first-child > td { background: #fff7ee; font-weight: 700; }
+  td p:last-child, td ul:last-child { margin-bottom: 0; }
+
+  // 特商法の表記テーブル
+  .law-table { display: table; table-layout: auto; overflow: visible; margin: .6em 0 1.4em; border-radius: 16px;
+    th, td { padding: 16px 18px !important; border: 0 !important; border-bottom: 1px solid #f1e3d3 !important; }
+    th { width: 32%; background: #fff0e6; }
+    td, tr:first-child > td { background: transparent; font-weight: 400; }
+  }
+
+  // フッター
+  footer, .site-footer {
+    margin-top: 2.6em;
+    padding: 1.4em 0 0;
+    text-align: center;
+    color: #a99b8a;
+    font-size: .8rem;
+    border-top: 2px dashed #ffe3cc;
+    p, span { margin: 0; font-size: .8rem; color: #a99b8a; }
+  }
+  .site-footer { margin-top: 3em; }
+  .container > header { border: 0; padding: 0; }
+
+  @media (max-width: 700px) {
+    .page-header { padding: 28px 16px 56px; }
+    &.legal::before { height: 124px; background-position: center 28px, 0 0, 0 0, 0 0, 0 0; }
+    .main-content, .container { margin: -36px 12px 28px; padding: 26px 18px 20px; border-radius: 22px; }
+    h1 { font-size: 1.5rem; }
+    h2 { font-size: 1.1rem; margin-top: 1.9em !important; padding: .5em .8em; }
+    h3 { font-size: 1rem; }
+    table { font-size: .86rem; }
+    th, td { padding: .5em .6em !important; }
+    .law-table { display: block; overflow: visible;
+      tbody, tr { display: block; }
+      th, td { display: block; width: 100%; }
+      th { border-bottom: 0 !important; padding: 12px 16px 6px !important; border-radius: 12px 12px 0 0; }
+      td { padding: 8px 16px 14px !important; }
     }
   }
-
-  // 導入文
-  > p:first-of-type {
-    text-align: center;
-    font-size: 1.1rem;
-    color: #666;
-    margin-bottom: 50px;
-  }
-
-  // アプリカードのグリッド（直接のh3のみ非表示）
-  > h3 {
-    display: none; // アプリ名の見出しは非表示（カード内で表示）
-  }
-
-  > h3 + p,
-  > h3 + p + ul {
-    display: none; // 元のリストスタイルを非表示
-  }
 }
-
-
-.project-tagline {
-  opacity: 0.9;
-  font-size: 1.2em;
-}
-
-.site-footer {
-  text-align: center;
-  padding: 2rem 0;
-  margin-top: 3rem;
-  border-top: 1px solid #eee;
-}
-
-
 
 // ===== トップページ（案A） =====
 body.home {
