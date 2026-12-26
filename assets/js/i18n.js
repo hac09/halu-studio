@@ -468,7 +468,7 @@ const translations = {
         
         // Privacy Policy (shared)
         'privacy-h1': 'プライバシーポリシー',
-        'privacy-updated': '最終更新日：2026年12月3日',
+        'privacy-updated': '最終更新日：2026年12月26日',
         'privacy-s1-heading': '1. はじめに',
         'privacy-s1-intro': 'halu Studio（以下「当方」）は、当方が開発・提供するすべてのアプリケーション（以下「本アプリ」）において、ユーザーのプライバシーを尊重し、個人情報の適切な保護に努めています。本ポリシーは、当方のすべてのアプリに共通して適用されます。',
         'privacy-s1-app-label': '対象アプリ：',
@@ -509,7 +509,7 @@ const translations = {
         'privacy-s4-1-heading': '4.1 クラウド保存（一部アプリ）',
         'privacy-s4-1-content': '通信・見守り機能を持つアプリ（例：ここおる）では、チェックイン記録・通知設定などのデータをGoogle Firebase（Firestore）を使ってクラウドに保存しています。これにより家族間でリアルタイムに情報を共有できます。',
         'privacy-s4-2-heading': '4.2 端末内保存（一部アプリ）',
-        'privacy-s4-2-content': '通信機能を持たないアプリ（例：TravelLogger、出退勤記録）では、データはすべてお使いの端末内にのみ保存されます。外部サーバーへの送信は行いません。',
+        'privacy-s4-2-content': '記録をクラウドに保存しないアプリ（例：TravelLogger、出退勤記録）では、記録したデータは端末内にのみ保存されます。広告、利用状況の分析、不具合の調査、課金に必要な情報は「5. 第三者サービスの利用」のとおり送信します。',
         'privacy-s4-3-heading': '4.3 データの削除',
         'privacy-s4-3-item1': 'アプリを削除すると、端末内のデータは完全に削除されます',
         'privacy-s4-3-item2': 'クラウドに保存されたデータは、アカウント削除機能（アプリ内設定）から削除できます',
@@ -1077,7 +1077,7 @@ const translations = {
         
         // Privacy Policy (shared)
         'privacy-h1': 'Privacy Policy',
-        'privacy-updated': 'Last Updated: November 1, 2026',
+        'privacy-updated': 'Last Updated: December 26, 2026',
         'privacy-s1-heading': '1. Introduction',
         'privacy-s1-intro': 'halu Studio ("we" or "us") is committed to protecting the privacy of users of all applications ("Apps") we develop and provide. This policy applies to all halu Studio apps.',
         'privacy-s1-app-label': 'Applicable apps:',
@@ -1118,7 +1118,7 @@ const translations = {
         'privacy-s4-1-heading': '4.1 Cloud Storage (select apps)',
         'privacy-s4-1-content': 'Apps with communication or safety-monitoring features (e.g., Coco-Iru) store check-in records and notification settings in Google Firebase (Firestore), enabling real-time sharing between family members.',
         'privacy-s4-2-heading': '4.2 On-Device Storage (select apps)',
-        'privacy-s4-2-content': 'Apps without communication features (e.g., TravelLogger, Attendance) store all data locally on your device. No data is sent to external servers.',
+        'privacy-s4-2-content': 'In apps that do not save your records to the cloud (e.g., TravelLogger, Attendance), the data you record is stored only on your device. Information needed for advertising, usage analytics, crash investigation, and purchases is sent as described in "5. Third-Party Services".',
         'privacy-s4-3-heading': '4.3 Data Deletion',
         'privacy-s4-3-item1': 'Deleting the app permanently removes all locally stored data from your device',
         'privacy-s4-3-item2': 'Cloud-stored data can be deleted via the account deletion feature in the app settings',
@@ -1676,7 +1676,7 @@ const translations = {
         
         // Privacy Policy (shared)
         'privacy-h1': '개인정보 처리방침',
-        'privacy-updated': '최종 업데이트: 2026년 10월 30일',
+        'privacy-updated': '최종 업데이트: 2026년 12월 26일',
         'privacy-s1-heading': '1. 소개',
         'privacy-s1-intro': 'halu Studio(이하 "당사")는 당사가 개발·제공하는 모든 애플리케이션(이하 "앱")에서 이용자의 개인정보를 존중하고 적절히 보호하기 위해 노력합니다. 본 방침은 당사의 모든 앱에 공통으로 적용됩니다.',
         'privacy-s1-app-label': '대상 앱:',
@@ -1717,7 +1717,7 @@ const translations = {
         'privacy-s4-1-heading': '4.1 클라우드 저장(일부 앱)',
         'privacy-s4-1-content': '통신·돌봄 기능을 갖춘 앱(예: Coco-Iru)에서는 체크인 기록·알림 설정 등의 데이터를 Google Firebase(Firestore)를 통해 클라우드에 저장합니다. 이를 통해 가족 간 실시간 정보 공유가 가능합니다.',
         'privacy-s4-2-heading': '4.2 기기 내 저장(일부 앱)',
-        'privacy-s4-2-content': '통신 기능이 없는 앱(예: TravelLogger, 출퇴근 기록)은 모든 데이터를 기기 내에만 저장합니다. 외부 서버로 전송하지 않습니다.',
+        'privacy-s4-2-content': '기록을 클라우드에 저장하지 않는 앱(예: TravelLogger, 출퇴근 기록)에서는 기록한 데이터가 기기 내에만 저장됩니다. 광고, 이용 현황 분석, 오류 조사, 결제에 필요한 정보는 "5. 제3자 서비스 이용"에 따라 전송됩니다.',
         'privacy-s4-3-heading': '4.3 데이터 삭제',
         'privacy-s4-3-item1': '앱을 삭제하면 기기 내 데이터가 완전히 삭제됩니다',
         'privacy-s4-3-item2': '클라우드에 저장된 데이터는 앱 내 설정의 계정 삭제 기능으로 삭제할 수 있습니다',
@@ -2275,7 +2275,7 @@ const translations = {
         
         // Privacy Policy (shared)
         'privacy-h1': '隐私政策',
-        'privacy-updated': '最后更新：2026年11月1日',
+        'privacy-updated': '最后更新：2026年12月26日',
         'privacy-s1-heading': '1. 概述',
         'privacy-s1-intro': 'halu Studio（以下简称"我们"）在开发和提供的所有应用程序（以下简称"本应用"）中，尊重用户隐私并致力于妥善保护个人信息。本政策适用于我们的所有应用。',
         'privacy-s1-app-label': '适用应用：',
@@ -2316,7 +2316,7 @@ const translations = {
         'privacy-s4-1-heading': '4.1 云端存储（部分应用）',
         'privacy-s4-1-content': '具有通信·关怀功能的应用（例如 Coco-Iru）使用 Google Firebase（Firestore）将打卡记录、通知设置等数据存储在云端，以便家庭成员之间实时共享信息。',
         'privacy-s4-2-heading': '4.2 本地存储（部分应用）',
-        'privacy-s4-2-content': '不具备通信功能的应用（例如 TravelLogger、考勤应用）将所有数据仅存储在您的设备本地，不会发送至外部服务器。',
+        'privacy-s4-2-content': '不将记录保存到云端的应用（例如 TravelLogger、考勤应用）中，您记录的数据仅存储在您的设备本地。广告、使用情况分析、故障排查和购买所需的信息将按“5. 第三方服务”所述发送。',
         'privacy-s4-3-heading': '4.3 数据删除',
         'privacy-s4-3-item1': '删除应用后，设备本地数据将被彻底删除',
         'privacy-s4-3-item2': '存储在云端的数据可通过应用内设置中的账户删除功能进行删除',
@@ -2874,7 +2874,7 @@ const translations = {
         
         // Privacy Policy (shared)
         'privacy-h1': '隱私權政策',
-        'privacy-updated': '最後更新：2026年11月1日',
+        'privacy-updated': '最後更新：2026年12月26日',
         'privacy-s1-heading': '1. 概述',
         'privacy-s1-intro': 'halu Studio（以下簡稱「我們」）在開發及提供的所有應用程式（以下簡稱「本應用」）中，尊重使用者隱私並致力於妥善保護個人資訊。本政策適用於我們所有的應用程式。',
         'privacy-s1-app-label': '適用應用程式：',
@@ -2915,7 +2915,7 @@ const translations = {
         'privacy-s4-1-heading': '4.1 雲端儲存（部分應用程式）',
         'privacy-s4-1-content': '具備通訊·關懷功能的應用程式（例如 Coco-Iru）使用 Google Firebase（Firestore）將打卡記錄、通知設定等資料儲存於雲端，以便家庭成員之間即時分享資訊。',
         'privacy-s4-2-heading': '4.2 本機儲存（部分應用程式）',
-        'privacy-s4-2-content': '不具備通訊功能的應用程式（例如 TravelLogger、出勤記錄）將所有資料僅儲存於您的裝置本機，不會傳送至外部伺服器。',
+        'privacy-s4-2-content': '不將記錄儲存到雲端的應用程式（例如 TravelLogger、出勤記錄）中，您記錄的資料僅儲存於您的裝置本機。廣告、使用情況分析、故障排查及購買所需的資訊將依「5. 第三方服務」所述傳送。',
         'privacy-s4-3-heading': '4.3 資料刪除',
         'privacy-s4-3-item1': '刪除應用程式後，裝置本機資料將被完全刪除',
         'privacy-s4-3-item2': '儲存於雲端的資料可透過應用程式設定中的帳號刪除功能進行刪除',
