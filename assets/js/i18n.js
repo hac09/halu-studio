@@ -468,7 +468,7 @@ const translations = {
         
         // Privacy Policy (shared)
         'privacy-h1': 'プライバシーポリシー',
-        'privacy-updated': '最終更新日：2026年12月26日',
+        'privacy-updated': '最終更新日：2026年12月27日',
         'privacy-s1-heading': '1. はじめに',
         'privacy-s1-intro': 'halu Studio（以下「当方」）は、当方が開発・提供するすべてのアプリケーション（以下「本アプリ」）において、ユーザーのプライバシーを尊重し、個人情報の適切な保護に努めています。本ポリシーは、当方のすべてのアプリに共通して適用されます。',
         'privacy-s1-app-label': '対象アプリ：',
@@ -1077,7 +1077,7 @@ const translations = {
         
         // Privacy Policy (shared)
         'privacy-h1': 'Privacy Policy',
-        'privacy-updated': 'Last Updated: December 26, 2026',
+        'privacy-updated': 'Last Updated: December 27, 2026',
         'privacy-s1-heading': '1. Introduction',
         'privacy-s1-intro': 'halu Studio ("we" or "us") is committed to protecting the privacy of users of all applications ("Apps") we develop and provide. This policy applies to all halu Studio apps.',
         'privacy-s1-app-label': 'Applicable apps:',
@@ -1676,7 +1676,7 @@ const translations = {
         
         // Privacy Policy (shared)
         'privacy-h1': '개인정보 처리방침',
-        'privacy-updated': '최종 업데이트: 2026년 12월 26일',
+        'privacy-updated': '최종 업데이트: 2026년 12월 27일',
         'privacy-s1-heading': '1. 소개',
         'privacy-s1-intro': 'halu Studio(이하 "당사")는 당사가 개발·제공하는 모든 애플리케이션(이하 "앱")에서 이용자의 개인정보를 존중하고 적절히 보호하기 위해 노력합니다. 본 방침은 당사의 모든 앱에 공통으로 적용됩니다.',
         'privacy-s1-app-label': '대상 앱:',
