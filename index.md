@@ -16,7 +16,7 @@ layout: default
 </div>
 </a>
 </div>
-<div class="app-card" data-release="2025-12-25" data-updated="2026-10-12">
+<div class="app-card" data-release="2025-12-25" data-updated="2026-12-27">
 <a class="app-link" href="https://apps.apple.com/jp/app/id6756373455" target="_blank" rel="noopener">
 <img class="app-icon" src="{{ '/assets/images/travellogger-icon.png' | relative_url }}" alt="TravelLogger">
 <div class="app-body">
@@ -26,7 +26,7 @@ layout: default
 </div>
 </a>
 </div>
-<div class="app-card" data-release="2026-01-04" data-updated="2026-11-01">
+<div class="app-card" data-release="2026-01-04" data-updated="2026-12-27">
 <a class="app-link" href="https://apps.apple.com/jp/app/id6756882518" target="_blank" rel="noopener">
 <img class="app-icon" src="{{ '/assets/images/attendance-icon.png' | relative_url }}" alt="出退勤記録">
 <div class="app-body">
@@ -46,7 +46,7 @@ layout: default
 </div>
 </a>
 </div>
-<div class="app-card" data-release="2026-01-04" data-updated="2026-02-08">
+<div class="app-card" data-release="2026-01-04" data-updated="2026-12-27">
 <a class="app-link" href="https://apps.apple.com/jp/app/id6756515582" target="_blank" rel="noopener">
 <img class="app-icon" src="{{ '/assets/images/divvy-icon.png' | relative_url }}" alt="割勘マスター">
 <div class="app-body">
@@ -76,7 +76,7 @@ layout: default
 </div>
 </a>
 </div>
-<div class="app-card" data-release="2026-11-04" data-updated="2026-11-04">
+<div class="app-card" data-release="2026-11-04" data-updated="2026-12-27">
 <a class="app-link" href="https://apps.apple.com/jp/app/id6823945469" target="_blank" rel="noopener">
 <img class="app-icon" src="{{ '/assets/images/takibi-icon.png' | relative_url }}" alt="焚き火日和">
 <div class="app-body">
