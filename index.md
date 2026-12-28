@@ -36,7 +36,7 @@ layout: default
 </div>
 </a>
 </div>
-<div class="app-card" data-release="2026-01-04" data-updated="2026-01-11">
+<div class="app-card" data-release="2026-01-04" data-updated="2026-12-28">
 <a class="app-link" href="https://apps.apple.com/jp/app/id6757141066" target="_blank" rel="noopener">
 <img class="app-icon" src="{{ '/assets/images/scanner-icon.png' | relative_url }}" alt="書類スキャナー">
 <div class="app-body">
