@@ -468,7 +468,7 @@ const translations = {
         
         // Privacy Policy (shared)
         'privacy-h1': 'プライバシーポリシー',
-        'privacy-updated': '最終更新日：2026年12月27日',
+        'privacy-updated': '最終更新日：2026年12月29日',
         'privacy-s1-heading': '1. はじめに',
         'privacy-s1-intro': 'halu Studio（以下「当方」）は、当方が開発・提供するすべてのアプリケーション（以下「本アプリ」）において、ユーザーのプライバシーを尊重し、個人情報の適切な保護に努めています。本ポリシーは、当方のすべてのアプリに共通して適用されます。',
         'privacy-s1-app-label': '対象アプリ：',
@@ -517,7 +517,7 @@ const translations = {
         'privacy-s5-intro': '本アプリは以下のサードパーティサービスを利用しており、各社のプライバシーポリシーに従ってデータが処理されます。',
         'privacy-s5-firebase-item1': '認証・データベース・プッシュ通知・クラウド処理に使用',
         'privacy-s5-firebase-item2': 'プライバシーポリシー：<a href="https://firebase.google.com/support/privacy" target="_blank">https://firebase.google.com/support/privacy</a>',
-        'privacy-s5-admob-item1': '無料プランへの広告配信に使用',
+        'privacy-s5-admob-item1': '無料プランへの広告配信と、焚き火日和で見る人が選んだときに流れる広告の配信に使用',
         'privacy-s5-admob-item2': 'プライバシーポリシー：<a href="https://policies.google.com/privacy" target="_blank">https://policies.google.com/privacy</a>',
         'privacy-s5-revenuecat-item1': 'サブスクリプション・課金管理に使用',
         'privacy-s5-revenuecat-item2': 'プライバシーポリシー：<a href="https://www.revenuecat.com/privacy" target="_blank">https://www.revenuecat.com/privacy</a>',
@@ -546,7 +546,7 @@ const translations = {
 
         // Terms of Service (shared)
         'terms-h1': '利用規約',
-        'terms-updated': '最終更新日：2026年12月6日',
+        'terms-updated': '最終更新日：2026年12月29日',
         'terms-s1-heading': '1. はじめに',
         'terms-s1-intro': '本利用規約（以下「本規約」）は、halu Studio（以下「当方」）が提供するすべてのアプリケーション（以下「本アプリ」）の利用条件を定めるものです。本アプリをダウンロード・インストールした時点で、本規約に同意したものとみなします。',
         'terms-s1-app-label': '対象アプリ：',
@@ -1077,7 +1077,7 @@ const translations = {
         
         // Privacy Policy (shared)
         'privacy-h1': 'Privacy Policy',
-        'privacy-updated': 'Last Updated: December 27, 2026',
+        'privacy-updated': 'Last Updated: December 29, 2026',
         'privacy-s1-heading': '1. Introduction',
         'privacy-s1-intro': 'halu Studio ("we" or "us") is committed to protecting the privacy of users of all applications ("Apps") we develop and provide. This policy applies to all halu Studio apps.',
         'privacy-s1-app-label': 'Applicable apps:',
@@ -1126,7 +1126,7 @@ const translations = {
         'privacy-s5-intro': 'Our apps use the following third-party services. Data is processed in accordance with each provider\'s privacy policy.',
         'privacy-s5-firebase-item1': 'Used for authentication, database, push notifications, and cloud processing',
         'privacy-s5-firebase-item2': 'Privacy Policy: <a href="https://firebase.google.com/support/privacy" target="_blank">https://firebase.google.com/support/privacy</a>',
-        'privacy-s5-admob-item1': 'Used to serve ads on the free plan',
+        'privacy-s5-admob-item1': 'Used to serve ads on the free plan, and the optional ads users choose to watch in Takibi',
         'privacy-s5-admob-item2': 'Privacy Policy: <a href="https://policies.google.com/privacy" target="_blank">https://policies.google.com/privacy</a>',
         'privacy-s5-revenuecat-item1': 'Used for subscription and in-app purchase management',
         'privacy-s5-revenuecat-item2': 'Privacy Policy: <a href="https://www.revenuecat.com/privacy" target="_blank">https://www.revenuecat.com/privacy</a>',
@@ -1676,7 +1676,7 @@ const translations = {
         
         // Privacy Policy (shared)
         'privacy-h1': '개인정보 처리방침',
-        'privacy-updated': '최종 업데이트: 2026년 12월 27일',
+        'privacy-updated': '최종 업데이트: 2026년 12월 29일',
         'privacy-s1-heading': '1. 소개',
         'privacy-s1-intro': 'halu Studio(이하 "당사")는 당사가 개발·제공하는 모든 애플리케이션(이하 "앱")에서 이용자의 개인정보를 존중하고 적절히 보호하기 위해 노력합니다. 본 방침은 당사의 모든 앱에 공통으로 적용됩니다.',
         'privacy-s1-app-label': '대상 앱:',
@@ -1725,7 +1725,7 @@ const translations = {
         'privacy-s5-intro': '앱은 다음 서드파티 서비스를 이용하며, 각 회사의 개인정보 처리방침에 따라 데이터가 처리됩니다.',
         'privacy-s5-firebase-item1': '인증·데이터베이스·푸시 알림·클라우드 처리에 사용',
         'privacy-s5-firebase-item2': '개인정보처리방침: <a href="https://firebase.google.com/support/privacy" target="_blank">https://firebase.google.com/support/privacy</a>',
-        'privacy-s5-admob-item1': '무료 플랜 광고 게재에 사용',
+        'privacy-s5-admob-item1': '무료 플랜 광고와 Takibi에서 사용자가 보기를 선택한 광고의 게재에 사용',
         'privacy-s5-admob-item2': '개인정보처리방침: <a href="https://policies.google.com/privacy" target="_blank">https://policies.google.com/privacy</a>',
         'privacy-s5-revenuecat-item1': '구독·결제 관리에 사용',
         'privacy-s5-revenuecat-item2': '개인정보처리방침: <a href="https://www.revenuecat.com/privacy" target="_blank">https://www.revenuecat.com/privacy</a>',
@@ -2275,7 +2275,7 @@ const translations = {
         
         // Privacy Policy (shared)
         'privacy-h1': '隐私政策',
-        'privacy-updated': '最后更新：2026年12月26日',
+        'privacy-updated': '最后更新：2026年12月29日',
         'privacy-s1-heading': '1. 概述',
         'privacy-s1-intro': 'halu Studio（以下简称"我们"）在开发和提供的所有应用程序（以下简称"本应用"）中，尊重用户隐私并致力于妥善保护个人信息。本政策适用于我们的所有应用。',
         'privacy-s1-app-label': '适用应用：',
@@ -2324,7 +2324,7 @@ const translations = {
         'privacy-s5-intro': '本应用使用以下第三方服务，数据将按照各服务商的隐私政策进行处理。',
         'privacy-s5-firebase-item1': '用于身份验证、数据库、推送通知及云端处理',
         'privacy-s5-firebase-item2': '隐私政策：<a href="https://firebase.google.com/support/privacy" target="_blank">https://firebase.google.com/support/privacy</a>',
-        'privacy-s5-admob-item1': '用于免费套餐的广告投放',
+        'privacy-s5-admob-item1': '用于免费套餐的广告投放，以及焚火日和中用户选择观看的广告投放',
         'privacy-s5-admob-item2': '隐私政策：<a href="https://policies.google.com/privacy" target="_blank">https://policies.google.com/privacy</a>',
         'privacy-s5-revenuecat-item1': '用于订阅与应用内购买管理',
         'privacy-s5-revenuecat-item2': '隐私政策：<a href="https://www.revenuecat.com/privacy" target="_blank">https://www.revenuecat.com/privacy</a>',
@@ -2874,7 +2874,7 @@ const translations = {
         
         // Privacy Policy (shared)
         'privacy-h1': '隱私權政策',
-        'privacy-updated': '最後更新：2026年12月26日',
+        'privacy-updated': '最後更新：2026年12月29日',
         'privacy-s1-heading': '1. 概述',
         'privacy-s1-intro': 'halu Studio（以下簡稱「我們」）在開發及提供的所有應用程式（以下簡稱「本應用」）中，尊重使用者隱私並致力於妥善保護個人資訊。本政策適用於我們所有的應用程式。',
         'privacy-s1-app-label': '適用應用程式：',
@@ -2923,7 +2923,7 @@ const translations = {
         'privacy-s5-intro': '本應用程式使用以下第三方服務，資料將依各服務商的隱私權政策進行處理。',
         'privacy-s5-firebase-item1': '用於身份驗證、資料庫、推播通知及雲端處理',
         'privacy-s5-firebase-item2': '隱私權政策：<a href="https://firebase.google.com/support/privacy" target="_blank">https://firebase.google.com/support/privacy</a>',
-        'privacy-s5-admob-item1': '用於免費方案的廣告投放',
+        'privacy-s5-admob-item1': '用於免費方案的廣告投放，以及焚火日和中使用者選擇觀看的廣告投放',
         'privacy-s5-admob-item2': '隱私權政策：<a href="https://policies.google.com/privacy" target="_blank">https://policies.google.com/privacy</a>',
         'privacy-s5-revenuecat-item1': '用於訂閱與應用程式內購買管理',
         'privacy-s5-revenuecat-item2': '隱私權政策：<a href="https://www.revenuecat.com/privacy" target="_blank">https://www.revenuecat.com/privacy</a>',
