@@ -66,7 +66,7 @@ layout: default
 </div>
 </a>
 </div>
-<div class="app-card" data-release="2026-12-19" data-updated="2026-12-27">
+<div class="app-card" data-release="2026-12-19" data-updated="2026-12-29">
 <a class="app-link" href="https://apps.apple.com/jp/app/id6820070395" target="_blank" rel="noopener">
 <img class="app-icon" src="{{ '/assets/images/drivecross-icon.png' | relative_url }}" alt="ドライブCROSS">
 <div class="app-body">
