@@ -76,7 +76,7 @@ layout: default
 </div>
 </a>
 </div>
-<div class="app-card" data-release="2026-11-04" data-updated="2026-12-30">
+<div class="app-card" data-release="2026-11-04" data-updated="2026-12-31">
 <a class="app-link" href="https://apps.apple.com/jp/app/id6823945469" target="_blank" rel="noopener">
 <img class="app-icon" src="{{ '/assets/images/takibi-icon.png' | relative_url }}" alt="焚き火日和">
 <div class="app-body">
